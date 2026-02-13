@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Cinta Minahus Saniyah</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="preloader">
+    <div class="loader-line"></div>
+</div>
+
+<canvas id="particles"></canvas>
+
+<header class="hero">
+    <div class="hero-inner fade-up">
+        <h1>
+            Happy Valentine’s Day,<br>
+            <span class="accent">Cinta Minahus Saniyah.</span>
+        </h1>
+        <p class="typing"></p>
+        <button class="btn" onclick="scrollToMessage()">Read this slowly…</button>
+    </div>
+</header>
+
+<main>
+
+<section class="section glass fade-up">
+    <article>
+        <p>Thank you for being in my life. Maybe without you even realizing it, your presence brought colors I never had before.</p>
+
+        <p>Lately, there might have been some distance. Some small misunderstandings. But I don’t want to blame anyone.</p>
+
+        <p>I’m not perfect. Sometimes I’m not sensitive enough. Sometimes I don’t fully understand how to truly understand you.</p>
+
+        <p>I’m still learning to understand you better.</p>
+
+        <button class="btn subtle" onclick="revealMore()">
+            There’s one more thing.
+        </button>
+    </article>
+</section>
+
+<section class="section glass hidden" id="extraMessage">
+    <article>
+        <p>Whatever we are right now, whatever shape this relationship takes, I still respect you.</p>
+
+        <p>I don’t want to force anything. I don’t want to demand anything. I just want to be honest about the feelings that have been growing slowly.</p>
+
+        <p class="highlight">
+            Thank you for staying this far.
+        </p>
+
+        <button class="btn" onclick="showSecret()">
+            Click if you want to know.
+        </button>
+    </article>
+</section>
+
+<section class="section glass hidden" id="secret">
+    <article>
+        <p>I might not always know the best way to show how I feel.</p>
+
+        <p>But one thing is certain your presence means something to me. From the beginning until now, until this very second, that has never changed. It’s still the same.</p>
+
+        <p>I’m sorry for all my mistakes toward you. I’m sorry if sometimes I was too much, or if I ever made you feel uncomfortable or uneasy. And I’m sorry that I haven’t been able to give you anything yet.</p>
+
+        <p>And all my feelings are real. I was never playing around, never joking. Not even for a second did I ever have the intention to mess with your feelings.
+
+I’m sorry if I’ve been too much or too intense sometimes.</p>
+
+<p>And it’s never a joke.</p>
+
+        <p class="soft">
+        Thank you C.
+        </p>
+    </article>
+</section>
+
+</main>
+
+<footer class="ending fade-up">
+    <p>Calmly and sincerely.</p>
+
+    <button class="music-btn" onclick="toggleMusic(event)">
+        🎵 Play Music
+    </button>
+
+    <audio id="bgMusic">
+        <source src="velen.mp3" type="audio/mpeg">
+    </audio>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
